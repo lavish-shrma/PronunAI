@@ -1,0 +1,40 @@
+# Dependencies
+node_modules
+frontend/node_modules
+backend/venv
+venv
+
+# Build artifacts (we rebuild in Docker)
+frontend/dist
+
+# Env / Secrets
+.env
+.env.*
+backend/.env
+
+# IDE / OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+*.swp
+
+# Git
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+
+# Test files (not needed in production)
+backend/tests/
+backend/e2e_test.py
+
+# Logs
+*.log
+
+# Agents
+.agents/

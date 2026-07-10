@@ -1,0 +1,15 @@
+# Backend
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+python-multipart==0.0.20
+python-dotenv==1.2.2
+pydub==0.25.1
+
+# Local Whisper — CTranslate2-based, 4x faster on CPU than openai-whisper
+faster-whisper>=1.1.0
+
+# Text alignment for reference-text mode
+jiwer>=3.1.0
+
+# Offline TTS for generating test audio (Windows SAPI)
+pyttsx3>=2.90
