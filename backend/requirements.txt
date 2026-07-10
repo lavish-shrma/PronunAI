@@ -8,8 +8,3 @@ pydub==0.25.1
 # Local Whisper — CTranslate2-based, 4x faster on CPU than openai-whisper
 faster-whisper>=1.1.0
 
-# Text alignment for reference-text mode
-jiwer>=3.1.0
-
-# Offline TTS for generating test audio (Windows SAPI)
-pyttsx3>=2.90
